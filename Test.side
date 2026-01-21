@@ -1,0 +1,199 @@
+{
+  "id": "7b0be1ed-35a2-4021-baf4-9901e769e694",
+  "version": "2.0",
+  "name": "Test",
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+  "tests": [{
+    "id": "34239167-8f6b-4704-87e7-e6fa3fda7017",
+    "name": "T004",
+    "commands": []
+  }, {
+    "id": "8f617100-9dae-4b38-bb10-033749f5080a",
+    "name": "T003",
+    "commands": [{
+      "id": "6c7d20ee-ee0c-47e1-a6ef-a52385a9320d",
+      "comment": "",
+      "command": "click",
+      "target": "id=APjFqb",
+      "targets": [
+        ["id=APjFqb", "id"],
+        ["name=q", "name"],
+        ["css=#APjFqb", "css:finder"],
+        ["xpath=//textarea[@id='APjFqb']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "398e0743-1aad-4a8a-8d93-cb0e71b00c02",
+      "comment": "",
+      "command": "type",
+      "target": "id=APjFqb",
+      "targets": [
+        ["id=APjFqb", "id"],
+        ["name=q", "name"],
+        ["css=#APjFqb", "css:finder"],
+        ["xpath=//textarea[@id='APjFqb']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": "orange hrm live"
+    }, {
+      "id": "3aa8b487-abf8-463d-a982-57ecaeb8a316",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=div:nth-child(6) .mXwfNd",
+      "targets": [
+        ["css=div:nth-child(6) .mXwfNd", "css:finder"],
+        ["xpath=//div[@id='_MQRwacWqGsCWxc8P4vfBiA4_43']/div/div/div/div/div[6]/a/div", "xpath:idRelative"],
+        ["xpath=//div[6]/a/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7cd13d09-d911-416a-8d8f-e9beb2683133",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=div:nth-child(6) .mXwfNd",
+      "targets": [
+        ["css=div:nth-child(6) .mXwfNd", "css:finder"],
+        ["xpath=//div[@id='_MQRwacWqGsCWxc8P4vfBiA4_43']/div/div/div/div/div[6]/a/div", "xpath:idRelative"],
+        ["xpath=//div[6]/a/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bace7e4d-fe24-4c89-b670-3aea0f41de62",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=div:nth-child(5) > .C6AK7c > .mXwfNd",
+      "targets": [
+        ["css=div:nth-child(5) > .C6AK7c > .mXwfNd", "css:finder"],
+        ["xpath=//div[@id='_MQRwacWqGsCWxc8P4vfBiA4_43']/div/div/div/div/div[5]/a/div", "xpath:idRelative"],
+        ["xpath=//div[5]/a/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "80b7d2ba-10f9-495a-841d-ba5ed5ba06e1",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=div:nth-child(5) > .C6AK7c > .mXwfNd",
+      "targets": [
+        ["css=div:nth-child(5) > .C6AK7c > .mXwfNd", "css:finder"],
+        ["xpath=//div[@id='_MQRwacWqGsCWxc8P4vfBiA4_43']/div/div/div/div/div[5]/a/div", "xpath:idRelative"],
+        ["xpath=//div[5]/a/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5190d90a-db7e-4b97-b2b6-2f3b7910fd4b",
+      "comment": "",
+      "command": "open",
+      "target": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "6cd9c8d8-8bec-4044-a53c-9f52feecd604",
+    "name": "T001",
+    "commands": [{
+      "id": "a55eed5a-b6db-48bb-a9d8-4ddcd54ad7e8",
+      "comment": "",
+      "command": "open",
+      "target": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0c1f72a9-0478-4bfa-be04-56d7e03af066",
+      "comment": "",
+      "command": "setSpeed",
+      "target": "1500",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ed0a055c-9161-4435-9d7f-594b8166faed",
+      "comment": "",
+      "command": "click",
+      "target": "name=username",
+      "targets": [
+        ["name=username", "name"],
+        ["css=.oxd-input--focus", "css:finder"],
+        ["xpath=//input[@name='username']", "xpath:attributes"],
+        ["xpath=//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7091eaf5-3b79-4621-8091-f5fe1a6c010b",
+      "comment": "",
+      "command": "type",
+      "target": "name=username",
+      "targets": [
+        ["name=username", "name"],
+        ["css=.oxd-input--focus", "css:finder"],
+        ["xpath=//input[@name='username']", "xpath:attributes"],
+        ["xpath=//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "Admin"
+    }, {
+      "id": "c49fe610-d755-4a90-9bae-2a5d4bdf4af4",
+      "comment": "",
+      "command": "type",
+      "target": "name=password",
+      "targets": [
+        ["name=password", "name"],
+        ["css=.oxd-input--focus", "css:finder"],
+        ["xpath=//input[@name='password']", "xpath:attributes"],
+        ["xpath=//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div[2]/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/input", "xpath:position"]
+      ],
+      "value": "admin123"
+    }, {
+      "id": "efbdc2a9-abe8-4f86-aec1-07c4fcbcccd4",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "name=password",
+      "targets": [
+        ["name=password", "name"],
+        ["css=.oxd-input--focus", "css:finder"],
+        ["xpath=//input[@name='password']", "xpath:attributes"],
+        ["xpath=//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div[2]/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "88f64dbe-58ac-486f-bb33-e194357da0fb",
+      "comment": "",
+      "command": "click",
+      "target": "css=.oxd-userdropdown-name",
+      "targets": [
+        ["css=.oxd-userdropdown-name", "css:finder"],
+        ["xpath=//div[@id='app']/div/div/header/div/div[3]/ul/li/span/p", "xpath:idRelative"],
+        ["xpath=//p", "xpath:position"],
+        ["xpath=//p[contains(.,'manda user')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9e471bef-d299-42c9-b6b3-fb7b36ba7f04",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Logout",
+      "targets": [
+        ["linkText=Logout", "linkText"],
+        ["css=li:nth-child(4) > .oxd-userdropdown-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Logout')]", "xpath:link"],
+        ["xpath=//div[@id='app']/div/div/header/div/div[3]/ul/li/ul/li[4]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/web/index.php/auth/logout')]", "xpath:href"],
+        ["xpath=//li/ul/li[4]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Logout')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "79599e02-e20f-471c-9c16-c4e22632aac7",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["34239167-8f6b-4704-87e7-e6fa3fda7017"]
+  }],
+  "urls": ["https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"],
+  "plugins": []
+}

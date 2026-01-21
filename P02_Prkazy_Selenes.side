@@ -1,0 +1,105 @@
+{
+  "id": "f99d0388-250f-4f86-b9f4-a2e6204f743c",
+  "version": "2.0",
+  "name": "P02_Príkazy_Selenes",
+  "url": "https://www.google.sk",
+  "tests": [{
+    "id": "4abbfef0-f6a0-4b8c-bd52-2a463a1ae07f",
+    "name": "TC_001_Otvorenie_Web_Stranok",
+    "commands": [{
+      "id": "602226e4-8d90-43cc-9460-7361644c5c89",
+      "comment": "",
+      "command": "setSpeed",
+      "target": "1800",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a669fe26-74de-41df-9a77-de578925236d",
+      "comment": "",
+      "command": "//open",
+      "target": "https://www.google.sk",
+      "targets": [],
+      "value": "",
+      "opensWindow": true,
+      "windowHandleName": "Okno",
+      "windowTimeout": 2000
+    }, {
+      "id": "47baeb4c-386f-4eab-b1bc-39d78816fed1",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.facebook.sk",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f2bb422d-9713-4e1f-940e-6cc8d7ca149a",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.slovensko.sk",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b385b06f-a42b-4bb5-a8bd-826641222363",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.selenium.dev/",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "1f7f623c-5e17-410b-b11f-7edbef5bb0d3",
+    "name": "TC_002_Cakanie_Element_Wait",
+    "commands": [{
+      "id": "3ad71902-7e26-4b8d-9987-ebd188acb701",
+      "comment": "",
+      "command": "//echo",
+      "target": "Moja poznamka Zaciatok testu",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "39281209-63f4-4244-a847-e54abd2c77a5",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.facebook.com/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ceb12d30-9c9f-4a2c-8990-e1fe15430363",
+      "comment": "",
+      "command": "//waitForElementVisible",
+      "target": "css=.fb_logo",
+      "targets": [],
+      "value": "2000"
+    }, {
+      "id": "c6ec5987-db38-42d1-a327-ee3518927c2c",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.slovensko.sk/sk/titulna-stranka",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2e40135e-e9a7-4aa2-a3f1-573d7abadd5b",
+      "comment": "",
+      "command": "//waitForElementVisible",
+      "target": "css=#logo > img",
+      "targets": [],
+      "value": "2000"
+    }, {
+      "id": "f661a16b-b348-4215-9b43-21e9c2a4f67b",
+      "comment": "",
+      "command": "echo",
+      "target": "Test úspešný",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "6d3f00e4-b502-4942-a040-07604a8ae9a0",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["4abbfef0-f6a0-4b8c-bd52-2a463a1ae07f"]
+  }],
+  "urls": ["https://www.google.sk/"],
+  "plugins": []
+}
